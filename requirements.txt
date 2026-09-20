@@ -1,0 +1,5 @@
+numpy<3
+opencv-python<5
+PySide6-Essentials
+windows-capture>=2.0.1
+pywin32

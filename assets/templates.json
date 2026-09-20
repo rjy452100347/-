@@ -1,0 +1,92 @@
+[
+  {
+    "phase": "intro",
+    "source": "1.mp4",
+    "source_seconds": 0.0,
+    "source_sha256": "94751c6019ba96daa851d21f584624600fab54e3c8673de225f4f19433fe0628",
+    "header_size": [
+      436,
+      16
+    ],
+    "title_file": "0_title.png",
+    "title_rect": [
+      2,
+      1,
+      65,
+      15
+    ],
+    "content_file": "0_content.png",
+    "content_rect": [
+      78,
+      254,
+      281,
+      92
+    ],
+    "panel_rect": [
+      -5,
+      -4,
+      446,
+      395
+    ]
+  },
+  {
+    "phase": "game",
+    "source": "1.mp4",
+    "source_seconds": 4.0,
+    "source_sha256": "94751c6019ba96daa851d21f584624600fab54e3c8673de225f4f19433fe0628",
+    "header_size": [
+      756,
+      16
+    ],
+    "title_file": "1_title.png",
+    "title_rect": [
+      2,
+      1,
+      65,
+      15
+    ],
+    "content_file": "1_content.png",
+    "content_rect": [
+      273,
+      547,
+      212,
+      22
+    ],
+    "panel_rect": [
+      -5,
+      -4,
+      766,
+      598
+    ]
+  },
+  {
+    "phase": "game",
+    "source": "4.mp4",
+    "source_seconds": 1.0,
+    "source_sha256": "1a0a80d72282d5087f9168d82171c477c4f14e8b70c95465ae8bf1a2c42b77b9",
+    "header_size": [
+      604,
+      13
+    ],
+    "title_file": "2_title.png",
+    "title_rect": [
+      1,
+      1,
+      54,
+      12
+    ],
+    "content_file": "2_content.png",
+    "content_rect": [
+      218,
+      435,
+      170,
+      18
+    ],
+    "panel_rect": [
+      -4,
+      -4,
+      612,
+      477
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.spec
+!LieDetectorMonitor.spec
+.build-temp/
+.pip-cache/
+.wheelhouse/
+recordings/
+*.unfinished.mp4
+*.unfinished.avi
+reports/*
+!reports/RELEASE_VALIDATION.md
+!reports/ui_v1_1.png
